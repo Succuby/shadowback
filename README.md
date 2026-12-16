@@ -40,3 +40,7 @@ copy bin\Release\Shadowback.exe ..\
 ## Data
 
 `C:\ProgramData\Shadowback\` holds the undo log (`changes.log`), `Quarantine\`, `Backups\` and `Reports\`.
+
+## License
+
+MIT, © 2026 Tomoroga Cezar-Severus. See [LICENSE](LICENSE).
